@@ -1,11 +1,9 @@
 # RF / Antenna Portfolio
 
-RF antenna and transmission-line models simulated in ANSYS HFSS, CST Microwave Studio and Altair FEKO, including Ka-band phased arrays for satellite communications.
+RF antenna and transmission-line models simulated in ANSYS HFSS, CST Microwave Studio and Altair FEKO. The Ka-band phased arrays for satellite communications have moved to [TTC-and-Phased-Array-SatCom-Antennas](https://github.com/fereshtianamir-lab/TTC-and-Phased-Array-SatCom-Antennas).
 
 - [Antenna](Antenna/)
   - [HFSS Simulations](Antenna/HFSS-Simulations/)
-    - [Ka-band CP phased array 16×16, satellite communications](Antenna/HFSS-Simulations/Ka-Band-CP-Array-16x16/) – 16–21 GHz (Ka)
-    - [Ka-band CP phased array 8×8, satellite communications](Antenna/HFSS-Simulations/Ka-Band-CP-Array-8x8/) – 16–21 GHz (Ka)
     - [SIW-fed end-fire antenna](Antenna/HFSS-Simulations/SIW-Antenna/) – 7–13 GHz (X)
     - [Axial-mode helix (RHCP)](Antenna/HFSS-Simulations/Helix-Antenna/) – 1.15–1.33 GHz (L)
     - [Log-periodic dipole array](Antenna/HFSS-Simulations/Log-Periodic-Dipole-Array/) – 54–216 MHz (VHF)
